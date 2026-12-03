@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>November/December 2026 Update | The Blue Sky Ecosystem Projects CIC</title>
+    <title>The Blue Sky Ecosystem Projects CIC</title>
     <style>
         body {
             font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
@@ -12,18 +12,15 @@
             margin: 0;
             padding: 0;
             background-color: #fcfdfe;
-            display: flex;
-            flex-direction: column;
-            min-height: 100vh;
         }
-
+        
         /* Navigation Bar */
         .navbar {
             background-color: #0a3d62;
             display: flex;
             justify-content: space-between;
             align-items: center;
-            flex-wrap: wrap;
+            flex-wrap: wrap; 
             position: relative;
         }
         .logo {
@@ -32,7 +29,7 @@
             font-weight: bold;
             padding: 15px 20px;
         }
-
+        
         /* Mobile Menu Checkbox Hack */
         .menu-btn { display: none; }
         .menu-icon {
@@ -43,7 +40,7 @@
             padding: 10px 20px;
             user-select: none;
         }
-
+        
         .nav-links {
             list-style: none;
             margin: 0;
@@ -64,7 +61,7 @@
         .nav-links a:hover {
             background-color: #3c6382;
         }
-
+        
         /* Desktop Dropdown Setup */
         .dropdown-content {
             display: none;
@@ -91,86 +88,83 @@
         .nav-links li:hover .dropdown-content {
             display: block;
         }
-
-        /* Main Update Box */
-        main {
-            flex-grow: 1;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            padding: 50px 20px;
-        }
-
-        .update-box {
+        
+        /* Foundation Banner */
+        .foundation-banner {
+            background-color: #f39c12;
+            color: white;
             text-align: center;
-            background: #ffffff;
-            padding: 40px 30px;
-            border-radius: 8px;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
-            border: 1px solid #dcdde1;
-            width: 100%;
-            max-width: 650px;
-        }
-
-        .update-box h1 {
-            color: #0a3d62;
-            font-size: 20pt;
-            margin-top: 0;
-            margin-bottom: 10px;
-        }
-
-        .update-box p {
-            color: #555;
-            font-size: 12pt;
-            margin-bottom: 30px;
-        }
-
-        .button-group {
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            gap: 15px;
-            flex-wrap: wrap;
-        }
-
-        .update-btn {
-            display: inline-block;
-            background-color: #0a3d62;
-            color: #ffffff;
-            padding: 14px 28px;
-            font-size: 12pt;
+            padding: 10px 20px;
             font-weight: bold;
-            text-decoration: none;
-            border-radius: 6px;
-            border: 2px solid #0a3d62;
-            transition: all 0.3s ease;
+            font-size: 11pt;
         }
-
-        .update-btn:hover {
-            background-color: #3c6382;
-            border-color: #3c6382;
-            transform: translateY(-2px);
-        }
-
-        .update-btn.secondary {
-            background-color: #ffffff;
-            color: #0a3d62;
-        }
-
-        .update-btn.secondary:hover {
+        
+        /* Hero Section */
+        .hero {
+            text-align: center;
+            padding: 60px 20px;
             background-color: #eaf1f8;
-            color: #0a3d62;
-            border-color: #0a3d62;
         }
-
+        .hero h1 {
+            color: #0a3d62;
+            font-size: 28pt;
+            margin-bottom: 15px;
+            max-width: 900px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .hero p {
+            font-size: 14pt;
+            max-width: 900px;
+            margin: 0 auto 30px auto;
+            color: #555;
+        }
+        .hero a.inline-link {
+            color: #0a3d62;
+            font-weight: bold;
+            text-decoration: underline;
+        }
+        .hero a.inline-link:hover {
+            color: #3c6382;
+        }
+        .clinical-boundary {
+            background-color: #0a3d62;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 5px;
+            display: inline-block;
+            font-weight: bold;
+            margin-top: 15px;
+        }
+        
+        /* Updates Banner */
+        .updates-banner {
+            background-color: #3c6382;
+            color: white;
+            text-align: center;
+            padding: 15px 20px;
+            font-weight: normal;
+            font-size: 13pt;
+            border-bottom: 2px solid #82ccdd;
+        }
+        .updates-banner strong { font-weight: bold; color: #eaf1f8; }
+        
+        /* Main Content Grid */
+        .container { max-width: 1100px; margin: 50px auto; padding: 0 20px; }
+        .section-title { color: #3c6382; font-size: 22pt; border-bottom: 1px solid #ccc; padding-bottom: 10px; margin-bottom: 30px; text-align: center; }
+        .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; margin-bottom: 40px; }
+        .card { background: white; padding: 30px; border-radius: 8px; box-shadow: 0 4px 10px rgba(0,0,0,0.05); border: 1px solid #dcdde1; }
+        .card h3 { color: #0a3d62; margin-top: 0; font-size: 16pt; }
+        
         /* Footer */
-        .footer-wrapper { background-color: #222; color: white; margin-top: auto; }
+        .footer-wrapper { background-color: #222; color: white; margin-top: 50px; }
         .emergency-footer { text-align: center; padding: 30px 20px; border-bottom: 1px solid #444; }
         .emergency-footer h4 { color: #e74c3c; margin-top: 0; }
         .legal-footer { text-align: center; padding: 20px; font-size: 10pt; color: #aaa; }
-
-        /* Mobile Responsiveness */
+        
+        /* =========================================
+           MOBILE RESPONSIVENESS (Screens under 1000px)
+           ========================================= */
         @media (max-width: 1000px) {
             .menu-icon { display: block; }
             .nav-links {
@@ -186,6 +180,9 @@
                 padding: 15px 20px;
                 border-top: 1px solid #08304f;
             }
+            .grid {
+                grid-template-columns: 1fr;
+            }
             .dropdown-content {
                 position: relative;
                 min-width: 100%;
@@ -198,25 +195,27 @@
                 border-bottom: 1px solid #0a3d62;
                 border-top: none;
             }
-            .update-btn {
-                width: 100%;
-                box-sizing: border-box;
-            }
         }
     </style>
 </head>
 <body>
 
+    <!-- Foundational Build Banner -->
+    <div class="foundation-banner">
+        We are currently in our foundational build stage—prioritizing robust safeguarding, governance, and AET (Award in Education and Training) frameworks prior to our full community rollout.
+    </div>
+
     <!-- Mobile-Friendly Navigation -->
     <div class="navbar">
         <div class="logo">The Blue Sky Ecosystem Projects CIC</div>
-
+        
+        <!-- Hamburger Icon for Mobile -->
         <input type="checkbox" id="menu-btn" class="menu-btn">
         <label for="menu-btn" class="menu-icon">&#9776;</label>
-
+        
         <ul class="nav-links">
             <li><a href="/">Home</a></li>
-
+            
             <li class="dropdown">
                 <a href="#">About Us ▾</a>
                 <div class="dropdown-content">
@@ -224,7 +223,7 @@
                     <a href="founders.html">Our Founders & Lived Experience</a>
                 </div>
             </li>
-
+            
             <li class="dropdown">
                 <a href="#">What We Do ▾</a>
                 <div class="dropdown-content">
@@ -233,7 +232,7 @@
                     <a href="support.html">Emotional & Bereavement Support</a>
                 </div>
             </li>
-
+            
             <li class="dropdown">
                 <a href="#">Progress Updates ▾</a>
                 <div class="dropdown-content">
@@ -251,22 +250,54 @@
                     <a href="tel:07404784593">Phone: 07404784593</a>
                 </div>
             </li>
-
+            
             <li><a href="voice.html">Your Voice Matters</a></li>
+            
             <li><a href="register.html">Register</a></li>
         </ul>
     </div>
 
-    <main>
-        <div class="update-box">
-            <h1>November/December 2026 Update</h1>
-            <p>Choose whether to read our latest report online or download a copy to your device.</p>
-            <div class="button-group">
-                <a href="November_December%202026%20Progress%20Update.pdf#toolbar=0&navpanes=0" target="_blank" rel="noopener" class="update-btn">View Document</a>
-                <a href="November_December%202026%20Progress%20Update.pdf" download="November_December 2026 Progress Update.pdf" class="update-btn secondary">Download PDF</a>
+    <!-- Hero Section -->
+    <div class="hero">
+        <h1>Transforming Lived Experience Into Practical Support, Corporate & Community Resilience</h1>
+        
+        <!-- UPDATED INTRODUCTORY PARAGRAPH -->
+        <p>A West Cumbria-based Community Interest Company bridging the gap between individuals, employers, and frontline charities through structured educational workbooks and companion guides. As we actively build our foundation—undergoing professional workbook reviews and advancing our AET qualifications—we invite you to share your ideas and perspectives through our <a href="voice.html" class="inline-link">Your Voice Matters</a> initiative. Your evidence-based feedback will directly shape and tailor our future facilitated courses to exact community and corporate needs.</p>
+        
+        <div class="clinical-boundary">Where clinical intervention ends, our lived-experience support begins.</div>
+    </div>
+
+    <!-- Professional Journey Tracking Banner -->
+    <div class="updates-banner">
+        To track our journey and view our monthly milestone reports, please select the <strong>Progress Updates</strong> menu above.
+    </div>
+
+    <!-- Main Content Grid -->
+    <div class="container">
+        <h2 class="section-title">Our Strategic Pillars</h2>
+        
+        <div class="grid">
+            <div class="card">
+                <h3>Corporate Training & CPD</h3>
+                <p>We partner with employers to develop tailored mental health workbooks and accredited CPD courses. By fostering open, stigma-free communication in the workplace, our real-world frameworks help reduce absenteeism, alleviate pressure, and ensure employees feel supported rather than discriminated against.</p>
+            </div>
+            
+            <div class="card">
+                <h3>Emotional & Bereavement Guides</h3>
+                <p>Rooted entirely in profound lived experience, we design companion guides addressing impulse regulation, emotional resilience, and bereavement isolation. We provide the actionable, empathetic, non-clinical support necessary to navigate life after crisis.</p>
+            </div>
+            
+            <div class="card">
+                <h3>Sustainable Reinvestment & Transparency</h3>
+                <p>As a registered CIC, we operate a transparent 'split support' financial model. Generated revenue is utilized to sustainably build our organizational infrastructure and expand our services, while our surplus funds are strictly prioritized and reinvested directly into community initiatives. Our financial commitments are fully transparent, regulated by the Office of the Regulator of Community Interest Companies, and available for public review—ensuring absolute credibility and trust.</p>
+            </div>
+
+            <div class="card">
+                <h3>Adding Capacity to Charities</h3>
+                <p>We are not here to compete. Our goal is to stand alongside local West Cumbrian charities and community hubs, providing the physical equipment, educational frameworks, and shared capability they need to amplify the vital work they already do.</p>
             </div>
         </div>
-    </main>
+    </div>
 
     <!-- Footer Area -->
     <div class="footer-wrapper">
@@ -275,7 +306,7 @@
             <p>We are an educational and support organization, not an emergency clinical service.</p>
             <p>If you or someone you know is in immediate crisis, please call <strong>999</strong> or contact the Samaritans free at <strong>116 123</strong>.</p>
         </div>
-
+        
         <div class="legal-footer">
             &copy; 2026 The Blue Sky Ecosystem Projects CIC.<br>
             A registered Community Interest Company in England and Wales. Company Registration Number: 17386408.
